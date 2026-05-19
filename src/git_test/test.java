@@ -6,6 +6,7 @@ public class test {
 		// TODO 自動生成されたメソッド・スタブ
 		System.out.println("hayasi");
 		System.out.println(23);
+		System.out.println("abc");
 	}
 
 }
