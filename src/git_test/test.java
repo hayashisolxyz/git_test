@@ -7,6 +7,7 @@ public class test {
 		System.out.println("hayasi");
 		System.out.println(23);
 		System.out.println("abc");
+		System.out.println("github");
 	}
 
 }
